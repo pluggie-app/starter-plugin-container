@@ -31,7 +31,7 @@ export function pluginManifest() {
     runtime: {
       apiVersion: "v1" as const,
       services: [{ id: "content" }, { id: "notify", optional: true }],
-      // Declared so the owner approves them at enable; a plugin callback credential (BACKLOG EXT-2) will use them.
+      // Declared so the owner approves them at enable; a plugin callback credential will use them.
       grants: ["notify:Send"],
       settings: jsonSchema(settingsSchema),
       ops: OPERATIONS.map((op) => ({

@@ -17,7 +17,7 @@ It never imports Pluggie code. Everything it needs from Pluggie is a documented 
 
 An op also needs its action (`plugin-reviews:Submit`, ...) in the context. An admin page's context carries none, so a page can never run an op.
 
-The same plugin runs as a Cloudflare Worker in [`../plugin-cloudflare`](../plugin-cloudflare); `src/plugin/` is identical in both.
+The same plugin runs as a Cloudflare Worker in [`starter-plugin-cloudflare`](https://github.com/pluggie-app/starter-plugin-cloudflare); `src/plugin/` is identical in both.
 
 ## Run it locally
 
@@ -90,3 +90,7 @@ npm test                                  # unit tests
 DATABASE_URL=postgres://... npm test      # plus the Postgres integration test
 npm run check                             # npm ci, test, build
 ```
+
+## License
+
+MIT
